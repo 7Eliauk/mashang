@@ -1,0 +1,36 @@
+/* src/assets/css/global.css */
+/* 1. 清除所有链接（a标签、router-link）的默认样式 */
+a {
+    text-decoration: none;
+    /* 去掉下划线 */
+    color: #333;
+    /* 与普通文字同色（根据你的项目调整） */
+    outline: none;
+    /* 清除点击时的蓝色边框 */
+}
+
+a:hover,
+a:active,
+a:visited {
+    text-decoration: none;
+    /* 确保所有状态都无下划线 */
+    color: #333;
+    /* 保持颜色一致 */
+}
+
+/* 2. 清除 Vue Router 激活态的默认样式（可选） */
+.router-link-active {
+    text-decoration: none;
+    color: #333;
+    font-weight: normal;
+    /* 清除默认加粗 */
+}
+
+/* 3. 可选：设置全局字体（让整个项目字体统一） */
+body {
+    margin: 0;
+    /* 清除页面默认边距 */
+    padding: 0;
+    font-family: "Microsoft YaHei", sans-serif;
+    /* 全局字体 */
+}
